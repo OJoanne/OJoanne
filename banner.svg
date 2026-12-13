@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Joanne Fan</title><desc id="desc">MSc Biostatistics at University of Toronto, Dalla Lana School of Public Health</desc>
+<rect width="1000" height="300" rx="22" fill="#f5f7f2"/>
+<rect x="746" y="24" width="210" height="252" rx="105" fill="#d8e8dd"/>
+<ellipse cx="835" cy="167" rx="89" ry="97" fill="#c4dce6" opacity=".75"/>
+<g fill="none" stroke="#538d85" stroke-width="3" stroke-linecap="round"><path d="M756 239 Q804 221 819 77 Q851 206 933 53"/><path d="M755 247 H940" stroke="#93b6b1" stroke-width="1.5"/></g>
+<g fill="#427988"><circle cx="777" cy="218" r="6"/><circle cx="802" cy="176" r="6"/><circle cx="819" cy="91" r="6"/><circle cx="863" cy="166" r="6"/><circle cx="926" cy="67" r="6"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="55" y="57" font-size="18" letter-spacing="5" fill="#577968">HELLO, WORLD</text><text x="52" y="129" font-family="Georgia, serif" font-size="72" fill="#284e50">Joanne Fan.</text><text x="55" y="176" font-size="25" fill="#345e66">MSc Biostatistics @ University of Toronto</text><text x="55" y="211" font-size="22" fill="#577968">Dalla Lana School of Public Health</text><path d="M55 235 H692" stroke="#b1cbc0" stroke-width="2"/><text x="55" y="265" font-size="16" letter-spacing="3" fill="#577968">STATISTICS · RESEARCH · CREATIVITY</text></g></svg>
