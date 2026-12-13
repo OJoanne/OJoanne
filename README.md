@@ -11,9 +11,7 @@ Clinical Trials · Data Visualization
 
 ### 03 / Languages & tools
 
-**R** · **RStudio** · **Git** · **LaTeX** · **Unix** (learning)
-
-Currently learning Unix and high-performance computing.
+**R** · **RStudio** · **Git** · **LaTeX** · **Unix** 
 
 ### 04 / Research & projects
 
